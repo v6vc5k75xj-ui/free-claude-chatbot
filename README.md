@@ -4,7 +4,7 @@
 
 **A completely free Claude AI chatbot that runs in your browser. No API key needed. Powered by [Puter.js](https://puter.com).**
 
-[🌐 Live Demo](https://v6vc5k75xj-ui.github.io/free-claude-chatbot/) · [GitHub](https://github.com/v6vc5k75xj-ui)
+[🌐 Live Demo](https://v6vc5k75xj-ui.github.io/free-claude-chatbot/) · [GitHub](https://github.com/Shoaib-Korabu)
 
 
 </div>
