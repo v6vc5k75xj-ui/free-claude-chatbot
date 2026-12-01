@@ -46,7 +46,7 @@ It works by using **[Puter.js](https://puter.com)** — a free service that hand
 
 ## 🌐 Live Demo
 
-👉 **[Open the chatbot](https://shoaib-korabu.github.io/free-claude-chatbot/)**
+👉 **[Open the chatbot]([https://shoaib-korabu.github.io/free-claude-chatbot/)](https://v6vc5k75xj-ui.github.io/free-claude-chatbot/)**
 
 When you open it for the first time:
 
